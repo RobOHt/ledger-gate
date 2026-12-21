@@ -160,6 +160,14 @@ select {
   border: 1px solid var(--border);
   border-radius: 10px;
   padding: 16px 18px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.workbench-grid > *,
+.two-col > *,
+.compare-grid > * {
+  min-width: 0;
 }
 
 .card-header {
